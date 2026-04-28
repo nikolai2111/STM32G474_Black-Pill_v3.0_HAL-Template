@@ -77,7 +77,7 @@ int main(void)
 	HAL_Init();
 
 	/* USER CODE BEGIN Init */
-#ifdef USE_UART_FOR_USB
+#ifdef USE_PINS_FOR_UART
 	/**
 	 * @note Disable internal buffering of the input stream to avoid unexpected
 	 * behavior with scanf(). Only need with scanf().
