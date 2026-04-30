@@ -188,7 +188,7 @@ void Error_Handler(void)
 		/**
 		 * @note NOP is used because HAL_Delay is based on interrupts and does
 		 * not work. So in the error state the CPU time does not matter. Led
-		 * flashed with approx. 200 Hz.
+		 * flashes with approx. 200 Hz.
 		 */
 		for (unsigned long i = 0; i < 850000; i++)
 		{
